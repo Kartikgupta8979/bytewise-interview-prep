@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Prepare for technical interviews with role-based questions, practical checklists, confidence tips, and a simple 30-day roadmap." />
+  <meta name="theme-color" content="#101a2b" />
+  <title>ByteWise — Technical Interview Prep</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="ByteWise home">
+        <span class="brand-mark">B<span>W</span></span>
+        <span class="brand-name">bytewise<span class="brand-dot">.</span><small>INTERVIEW PREP</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="primaryNav" aria-label="Main navigation">
+        <a href="#roles">Explore roles</a>
+        <a href="#practice">Practice</a>
+        <a href="#confidence">Confidence</a>
+        <a href="#roadmap">Roadmap</a>
+        <a class="nav-cta" href="#checklist">My checklist <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-dark" id="home">
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR INTERVIEW JOURNEY STARTS HERE</div>
+          <h1>Prepare smart.<br /><span>Show what you know.</span></h1>
+          <p class="hero-lead">A practical companion for your technical interviews — from choosing a role and practising questions to building the confidence to walk into the room ready.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#roles">Find your interview path <span aria-hidden="true">→</span></a>
+            <a class="text-link light-link" href="#roadmap">See the 30-day plan <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true"><span>DS</span><span>AK</span><span>RM</span><span>+</span></div>
+            <p><strong>Start where you are.</strong><br />Build your skills one day at a time.</p>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Interview preparation progress illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="floating-tag tag-top"><span class="tag-icon">✦</span> Practice with purpose</div>
+          <div class="dashboard-card">
+            <div class="dashboard-top"><span class="window-dots"><i></i><i></i><i></i></span><span class="tiny-label">YOUR PREP SPACE</span><span class="more-dots">•••</span></div>
+            <div class="dashboard-title">Today's focus <span class="date-pill">DAY 01</span></div>
+            <div class="focus-item"><span class="focus-check">✓</span><span><b>Core concepts</b><small>Revise data structures</small></span><span class="focus-time">25 min</span></div>
+            <div class="focus-item"><span class="focus-check">✓</span><span><b>Question practice</b><small>Solve 2 problems</small></span><span class="focus-time">30 min</span></div>
+            <div class="focus-item focus-pending"><span class="focus-empty"></span><span><b>Speak it out</b><small>Explain one solution</small></span><span class="focus-time">10 min</span></div>
+            <div class="progress-heading"><span>Weekly consistency</span><b>4 / 5 days</b></div>
+            <div class="progress-track"><span></span></div>
+            <div class="dashboard-foot"><span class="streak-icon">⚡</span> Small steps. Real progress.</div>
+          </div>
+          <div class="floating-tag tag-bottom"><span>✳</span> Confidence is a skill</div>
+          <div class="hero-spark spark-one">✳</div><div class="hero-spark spark-two">✦</div>
+        </div>
+      </div>
+      <div class="container hero-bottom">
+        <span>LESS GUESSING, MORE PREPARATION</span><span class="hero-line"></span><span>MADE FOR STUDENTS &amp; FUTURE PROFESSIONALS</span>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="container intro-grid">
+        <div><span class="strip-number">01</span><p><b>Know your role</b><small>Focus on the skills employers expect.</small></p></div>
+        <div><span class="strip-number">02</span><p><b>Practise with intent</b><small>Learn how to approach common questions.</small></p></div>
+        <div><span class="strip-number">03</span><p><b>Show up confidently</b><small>Build habits that make a good impression.</small></p></div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="roles">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div><span class="eyebrow eyebrow-dark">CHOOSE YOUR DIRECTION</span><h2>What role are you<br /><span>preparing for?</span></h2></div>
+          <p class="heading-note">Different jobs look for different strengths. Pick a path to see the topics, interview rounds, and questions worth practising first.</p>
+        </div>
+        <div class="role-grid" id="roleGrid" aria-live="polite">
+          <!-- Role cards are added by script.js -->
+        </div>
+        <div class="role-detail" id="roleDetail" hidden aria-live="polite">
+          <div class="detail-top"><div><span class="eyebrow eyebrow-dark">YOUR SELECTED PATH</span><h3 id="detailTitle">Role title</h3><p id="detailIntro"></p></div><button class="icon-button" id="closeRoleDetail" aria-label="Close role details">×</button></div>
+          <div class="detail-columns">
+            <div><h4>Skills to focus on</h4><div class="skill-tags" id="detailSkills"></div><h4 class="detail-subhead">Common interview stages</h4><ol class="round-list" id="detailRounds"></ol></div>
+            <div><h4>Questions to get started</h4><div class="detail-questions" id="detailQuestions"></div><a href="#practice" class="text-link detail-practice-link">Practise this role <span>→</span></a></div>
+          </div>
+        </div>
+        <p class="section-footnote"><span>✳</span> Not sure yet? Start with the role that sounds interesting. You can explore another path anytime.</p>
+      </div>
+    </section>
+
+    <section class="section practice-section" id="practice">
+      <div class="container practice-layout">
+        <div class="practice-intro">
+          <span class="eyebrow eyebrow-dark">THE PRACTICE ROOM</span>
+          <h2>Turn “I think I know”<br />into <span>“I can explain it.”</span></h2>
+          <p>Reading an answer is only the first step. Try answering out loud, structure your thoughts, and then reveal a suggested approach to compare.</p>
+          <div class="practice-note"><span class="note-icon">◎</span><p><b>Try this technique</b><small>Pause for 30 seconds, outline your answer, and explain it as though you're talking to an interviewer.</small></p></div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-card-header"><div><span class="eyebrow eyebrow-dark">QUESTION OF THE MOMENT</span><h3>Quick practice</h3></div><span class="practice-spark">✳</span></div>
+          <div class="practice-controls">
+            <label for="practiceRole">Interview path</label>
+            <select id="practiceRole" aria-label="Choose a role for practice"></select>
+            <label for="difficultySelect">Level</label>
+            <select id="difficultySelect"><option value="all">All levels</option><option value="Beginner">Beginner</option><option value="Intermediate">Intermediate</option></select>
+          </div>
+          <div class="question-meta"><span id="questionCategory">TECHNICAL</span><span id="questionLevel">BEGINNER</span></div>
+          <h4 class="practice-question" id="practiceQuestion">Choose a path and start practising.</h4>
+          <div class="think-box"><span class="think-icon">◷</span><p><b>Take a moment before revealing the approach.</b><small>Try to answer in your own words first.</small></p></div>
+          <div class="answer-panel" id="answerPanel" hidden><div class="answer-label">A GOOD WAY TO APPROACH IT</div><p id="practiceAnswer"></p><div class="answer-hint" id="practiceHint"></div></div>
+          <div class="practice-actions"><button class="button button-outline" id="revealAnswer">Reveal approach</button><button class="button button-dark" id="nextQuestion">Next question <span>→</span></button></div>
+          <div class="question-count" id="questionCount">Question 1</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="confidence">
+      <div class="container">
+        <div class="section-heading heading-row confidence-heading">
+          <div><span class="eyebrow eyebrow-dark">MORE THAN TECHNICAL SKILLS</span><h2>Confidence is built<br /><span>before interview day.</span></h2></div>
+          <p class="heading-note">Your knowledge matters, but the way you communicate and carry yourself helps interviewers understand it. These habits are learnable.</p>
+        </div>
+        <div class="confidence-grid">
+          <article class="confidence-card confidence-featured"><div class="confidence-illustration"><span class="person-head"></span><span class="person-body"></span><span class="speech-bubble">Hello!</span><span class="confidence-star">✳</span></div><div class="confidence-content"><span class="card-index">01 / COMMUNICATION</span><h3>Speak clearly, not quickly.</h3><p>Take a breath, listen to the full question, and organise your answer. It is okay to ask for a moment to think.</p><ul><li>Use simple, direct language.</li><li>Explain your reasoning step by step.</li><li>Ask a clarifying question when needed.</li></ul></div></article>
+          <article class="confidence-card"><span class="confidence-icon">◷</span><span class="card-index">02 / DISCIPLINE</span><h3>Be consistent, not perfect.</h3><p>Prepare in small focused sessions. A realistic routine you follow is better than a huge plan you abandon.</p><div class="mini-checks"><span>✓ Set a daily study slot</span><span>✓ Track topics you revise</span><span>✓ Review your mistakes</span></div></article>
+          <article class="confidence-card"><span class="confidence-icon">↗</span><span class="card-index">03 / BODY LANGUAGE</span><h3>Look engaged and attentive.</h3><p>Sit comfortably upright, keep a natural level of eye contact, and use calm, open gestures.</p><div class="mini-checks"><span>✓ Avoid distracting movements</span><span>✓ Keep your phone away</span><span>✓ Smile naturally when greeting</span></div></article>
+          <article class="confidence-card"><span class="confidence-icon">✧</span><span class="card-index">04 / HONESTY</span><h3>Own what you know.</h3><p>You do not need to know everything. Be honest about gaps and explain how you would find the answer.</p><div class="mini-checks"><span>✓ Never bluff an answer</span><span>✓ Share what you have tried</span><span>✓ Stay open to feedback</span></div></article>
+        </div>
+        <div class="star-method">
+          <div><span class="eyebrow eyebrow-dark">A SIMPLE ANSWER FRAMEWORK</span><h3>Use the <span>STAR method</span> for experience-based questions.</h3><p>It helps you tell a clear story when asked about teamwork, challenges, leadership, or problem-solving.</p></div>
+          <div class="star-steps"><div><b>S</b><span><strong>Situation</strong><small>Set the context.</small></span></div><div><b>T</b><span><strong>Task</strong><small>Explain your responsibility.</small></span></div><div><b>A</b><span><strong>Action</strong><small>Describe what you did.</small></span></div><div><b>R</b><span><strong>Result</strong><small>Share the outcome or learning.</small></span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section roadmap-section" id="roadmap">
+      <div class="container">
+        <div class="section-heading heading-row roadmap-heading">
+          <div><span class="eyebrow">A PLAN YOU CAN ACTUALLY FOLLOW</span><h2>30 days to a<br /><span>stronger interview game.</span></h2></div>
+          <p class="heading-note">A starter roadmap, not a strict rulebook. Adjust the pace to your schedule, and spend extra time on topics that need attention.</p>
+        </div>
+        <div class="roadmap-track">
+          <article class="roadmap-week"><div class="week-number">WEEK <b>01</b></div><div class="week-line"></div><span class="week-tag">BUILD THE BASE</span><h3>Know your fundamentals.</h3><p>Choose a role and identify the skills it expects. Revise core concepts before jumping into difficult problems.</p><ul><li>Pick one target role.</li><li>Revise programming basics.</li><li>Review core CS concepts.</li><li>Write down weak areas.</li></ul></article>
+          <article class="roadmap-week"><div class="week-number">WEEK <b>02</b></div><div class="week-line"></div><span class="week-tag">PRACTISE</span><h3>Make your knowledge usable.</h3><p>Move from reading to solving. Focus on understanding patterns rather than memorising solutions.</p><ul><li>Solve 1–2 problems daily.</li><li>Practise role-based questions.</li><li>Explain one answer aloud.</li><li>Review errors and retry.</li></ul></article>
+          <article class="roadmap-week"><div class="week-number">WEEK <b>03</b></div><div class="week-line"></div><span class="week-tag">COMMUNICATE</span><h3>Prepare your story.</h3><p>Interviewers also want to understand how you work, learn, and collaborate with other people.</p><ul><li>Prepare a short introduction.</li><li>Practise STAR answers.</li><li>Explain your projects.</li><li>Ask a friend for feedback.</li></ul></article>
+          <article class="roadmap-week"><div class="week-number">WEEK <b>04</b></div><div class="week-line"></div><span class="week-tag">GET INTERVIEW-READY</span><h3>Simulate the real thing.</h3><p>Practise under realistic conditions, polish the basics, and prepare questions for the interviewer.</p><ul><li>Complete 2 mock interviews.</li><li>Revise your weak topics.</li><li>Check resume and setup.</li><li>Plan interview-day logistics.</li></ul></article>
+        </div>
+        <div class="roadmap-reminder"><span>✳</span><p><b>Remember:</b> The goal isn't to finish every topic. It's to become better at explaining what you know and approaching what you don't.</p></div>
+      </div>
+    </section>
+
+    <section class="section section-light checklist-section" id="checklist">
+      <div class="container checklist-layout">
+        <div class="checklist-copy"><span class="eyebrow eyebrow-dark">YOUR PERSONAL PREP SPACE</span><h2>Small actions.<br /><span>Big difference.</span></h2><p>Use this checklist to stay organised before, during, and after an interview. Your progress is saved in this browser, so you can pick up where you left off.</p><div class="progress-card"><div class="progress-card-top"><span>YOUR READINESS CHECKLIST</span><b id="progressText">0% complete</b></div><div class="big-progress-track"><span id="bigProgressBar"></span></div><p id="progressMessage">Every checked task is one step forward.</p></div><button class="reset-button" id="resetChecklist">↺ Reset my checklist</button></div>
+        <div class="checklist-box">
+          <div class="checklist-group"><div class="checklist-group-title"><span class="checklist-step">01</span><div><h3>Before the interview</h3><small>Prepare with intention.</small></div><span class="group-count" id="beforeCount">0/5</span></div><div class="checklist-items" id="beforeItems"></div></div>
+          <div class="checklist-divider"></div>
+          <div class="checklist-group"><div class="checklist-group-title"><span class="checklist-step">02</span><div><h3>During the interview</h3><small>Stay present and professional.</small></div><span class="group-count" id="duringCount">0/4</span></div><div class="checklist-items" id="duringItems"></div></div>
+          <div class="checklist-divider"></div>
+          <div class="checklist-group"><div class="checklist-group-title"><span class="checklist-step">03</span><div><h3>After the interview</h3><small>Learn from every experience.</small></div><span class="group-count" id="afterCount">0/3</span></div><div class="checklist-items" id="afterItems"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta section-dark">
+      <div class="container closing-content"><div class="closing-decoration" aria-hidden="true">✳</div><span class="eyebrow">YOUR NEXT STEP STARTS NOW</span><h2>You don't have to be<br /><span>the perfect candidate.</span></h2><p>You just have to be prepared, curious, and willing to keep learning. Start with one question today.</p><a href="#practice" class="button button-primary">Start practising <span>→</span></a><div class="closing-stamp">LEARN <b>·</b> PRACTISE <b>·</b> IMPROVE</div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">B<span>W</span></span><span class="brand-name">bytewise<span class="brand-dot">.</span><small>INTERVIEW PREP</small></span></a><p>Built to make interview preparation<br />feel a little less overwhelming.</p><div class="footer-links"><a href="#roles">Explore roles</a><a href="#practice">Practice</a><a href="#confidence">Confidence</a><a href="#roadmap">Roadmap</a></div></div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> ByteWise. A student project made for learners.</span><span>Keep learning. Keep building. ✳</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
